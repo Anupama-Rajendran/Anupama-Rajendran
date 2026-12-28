@@ -8,9 +8,9 @@
 
 I am a Data Scientist currently transitioning from the world of Software Engineering through my Master's program. I specialize in the intersection of robust software engineering and advanced analytical modeling including AI engineering.
 
-🎓 Master’s Candidate: Diving deep into Data Science, Machine Learning, Gen AI and Big Data Analysis.
+🎓 Master’s Candidate: Graduated (Dec 2026) Masters in Data Science (Machine Learning, Gen AI, Data Analysis and Bioinformatics).
 
-💻 Background: Two+ years of experience in Software Development.
+💻 Background: 5+ years of experience across software and data.
 
 🌱 Learning: I’m currently busy re-wiring my brain from implementing explicit logic on application to investigating implicit patterns for models
 
