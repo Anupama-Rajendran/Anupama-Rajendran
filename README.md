@@ -6,7 +6,7 @@
 </div>
 
 
-I am a Data Scientist currently transitioning from the world of Software Engineering through my Master's program. I specialize in the intersection of robust software engineering and advanced analytical modeling including AI engineering.
+I am a Data Scientist transitioned from the world of Software Engineering through my Master's program. I specialize in the intersection of robust software engineering and advanced analytical modeling including AI engineering.
 
 🎓 Master’s Candidate: Graduated (Dec 2026) Masters in Data Science (Machine Learning, Gen AI, Data Analysis and Bioinformatics).
 
